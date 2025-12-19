@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Telog - Juego</title>
+	<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+	<div id="game-wrap">
+		<canvas id="game"></canvas>
+	</div>
+	<div id="hud">
+		<div id="hud-top">
+			<div id="levelLabel">Level [0]</div>
+			<div id="deathCounter">Deaths: 0</div>
+		</div>
+		<div id="hud-bottom">
+			<div id="permaLabel">Permadeath: False</div>
+			<div id="discordLink"><a href="https://discord.gg/FsYQbFmgJw" target="_blank" rel="noopener">https://discord.gg/FsYQbFmgJw</a></div>
+		</div>
+	</div>
+
+		<!-- SheetJS (XLSX) para leer Level.xlsx. Intenta local '/libs/xlsx.full.min.js' y cae al CDN si no existe -->
+		<script src="/libs/xlsx.full.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js'"></script>
+	<script src="/Player-Assets/PlayerSpriteSequence.js"></script>
+	<script src="/Goal-Assets/GoalSpriteSequence.js"></script>
+	<script src="/main.js"></script>
+</body>
+</html>
